@@ -1146,3 +1146,66 @@ select:focus-visible {
         transform: none;
     }
 }
+
+.depoimento-card {
+    flex: 1 1 280px;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 28px;
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.depoimento-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+}
+
+.depoimento-card::before {
+    content: "“";
+    color: var(--cor-primaria);
+    font-size: 56px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.depoimento-card p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 24px;
+    flex: 1;
+}
+
+.depoimento-nome {
+    color: var(--cor-escura);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.depoimento-cargo {
+    color: var(--cor-secundaria);
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .depoimento-card {
+        width: 100%;
+        max-width: 100%;
+        flex: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .depoimento-card:hover {
+        transform: none;
+    }
+}
