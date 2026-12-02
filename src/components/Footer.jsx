@@ -5,7 +5,6 @@ function Footer() {
 
         <nav>
             <a href="">Entrar</a>
-            <a href="">Publicar Vaga</a>
             <a href="">Sobre</a>
             <a href="">Privacidade</a>
         </nav>
