@@ -52,16 +52,6 @@ const vagaList = [
     },
     {
         id: 6,
-        empresa: "Arasaka",
-        cargo: "Designer de Produtos",
-        salario: "R$ 6.500,00",
-        modelo: "PJ",
-        area: "Design",
-        publicada: "12h",
-        localizacao: "Santa Catarina",
-    },
-    {
-        id: 7,
         empresa: "Atlas Corporation",
         cargo: "Assistente Administrativo",
         salario: "R$ 1.600,00",
@@ -71,7 +61,7 @@ const vagaList = [
         localizacao: "Rio Grande do Sul",
     },
     {
-        id: 8,
+        id: 7,
         empresa: "Atlas Corporation",
         cargo: "Estagiário de Design",
         salario: "R$ 1.400,00",
@@ -81,17 +71,7 @@ const vagaList = [
         localizacao: "Rio Grande do Sul",
     },
     {
-        id: 9,
-        empresa: "Black Mesa",
-        cargo: "Desenvolvedor Python",
-        salario: "R$ 3.500,00",
-        modelo: "Meio período",
-        area: "Engenharia",
-        publicada: "7h",
-        localizacao: "São Paulo",
-    },
-    {
-        id: 10,
+        id: 8,
         empresa: "Black Mesa",
         cargo: "Estagiário de Gestão de Projetos",
         salario: "R$ 1.500,00",
@@ -101,7 +81,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 11,
+        id: 9,
         empresa: "Cyberdyne Systems",
         cargo: "Designer UX/UI",
         salario: "R$ 7.000,00",
@@ -111,7 +91,7 @@ const vagaList = [
         localizacao: "São Paulo",
     },
     {
-        id: 12,
+        id: 10,
         empresa: "Cyberdyne Systems",
         cargo: "Estagiário de Desenvolvimento",
         salario: "R$ 2.000,00",
@@ -121,7 +101,7 @@ const vagaList = [
         localizacao: "Rio Grande do Sul",
     },
     {
-        id: 13,
+        id: 11,
         empresa: "InGen",
         cargo: "Assistente de Recursos Humanos",
         salario: "R$ 1.800,00",
@@ -131,7 +111,7 @@ const vagaList = [
         localizacao: "São Paulo",
     },
     {
-        id: 14,
+        id: 12,
         empresa: "InGen",
         cargo: "Designer Gráfico",
         salario: "R$ 2.200,00",
@@ -141,7 +121,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 15,
+        id: 13,
         empresa: "LexCorp",
         cargo: "Estagiário Administrativo",
         salario: "R$ 1.500,00",
@@ -151,7 +131,7 @@ const vagaList = [
         localizacao: "São Paulo",
     },
     {
-        id: 16,
+        id: 14,
         empresa: "LexCorp",
         cargo: "Gerente de Operações",
         salario: "R$ 12.000,00",
@@ -161,7 +141,7 @@ const vagaList = [
         localizacao: "Rio Grande do Sul",
     },
     {
-        id: 17,
+        id: 15,
         empresa: "Militech",
         cargo: "Desenvolvedor Mobile",
         salario: "R$ 4.000,00",
@@ -171,7 +151,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 18,
+        id: 16,
         empresa: "Militech",
         cargo: "Estagiário de Design Digital",
         salario: "R$ 1.700,00",
@@ -181,7 +161,7 @@ const vagaList = [
         localizacao: "São Paulo",
     },
     {
-        id: 19,
+        id: 17,
         empresa: "Oscorp",
         cargo: "Analista Financeiro",
         salario: "R$ 6.000,00",
@@ -191,7 +171,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 20,
+        id: 18,
         empresa: "Oscorp",
         cargo: "Designer de Experiência do Usuário",
         salario: "R$ 5.800,00",
@@ -201,7 +181,7 @@ const vagaList = [
         localizacao: "Rio Grande do Sul",
     },
     {
-        id: 21,
+        id: 19,
         empresa: "Stark Inc",
         cargo: "Desenvolvedor Back-end",
         salario: "R$ 7.000,00",
@@ -211,7 +191,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 22,
+        id: 20,
         empresa: "Stark Inc",
         cargo: "Estagiário de Design de Produtos",
         salario: "R$ 2.000,00",
@@ -221,7 +201,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 23,
+        id: 21,
         empresa: "Tech Solutions",
         cargo: "Desenvolvedor Front-end",
         salario: "R$ 1.000,00",
@@ -231,7 +211,7 @@ const vagaList = [
         localizacao: "São Paulo",
     },
     {
-        id: 24,
+        id: 22,
         empresa: "Umbrella Corporation",
         cargo: "Assistente de Marketing",
         salario: "R$ 2.000,00",
@@ -241,7 +221,7 @@ const vagaList = [
         localizacao: "Santa Catarina",
     },
     {
-        id: 25,
+        id: 23,
         empresa: "Umbrella Corporation",
         cargo: "Designer Multimídia",
         salario: "R$ 2.800,00",
@@ -251,23 +231,13 @@ const vagaList = [
         localizacao: "Rio Grande do Sul",
     },
     {
-        id: 26,
+        id: 24,
         empresa: "Wayne Enterprises",
         cargo: "Desenvolvedor de Software",
         salario: "R$ 4.500,00",
         modelo: "Meio período",
         area: "Engenharia",
         publicada: "26h",
-        localizacao: "Rio Grande do Sul",
-    },
-    {
-        id: 27,
-        empresa: "Wayne Enterprises",
-        cargo: "Estagiário de Administração",
-        salario: "R$ 1.900,00",
-        modelo: "Estagio",
-        area: "Gestão",
-        publicada: "27h",
         localizacao: "Rio Grande do Sul",
     }
 ]
